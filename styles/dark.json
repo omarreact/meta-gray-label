@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "title": "Theme 1 Dark",
+  "styles": {
+    "color": {
+      "background": "#061a22",
+      "text": "#eaf5f2"
+    }
+  }
+}
